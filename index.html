@@ -518,7 +518,8 @@ details.sect>.dbody{padding:0!important}
         </div>
         <div class="prow"><label>Obroty <button class="lockb" data-lock="revs" title="Zablokuj: ta wartość się nie zmieni, gdy ustawiasz inne">🔓</button></label><input id="revs" type="number" min="0" step="0.01" placeholder="np. 2"><input id="revsSl" type="range" min="0.05" max="20" step="0.05" value="2"></div>
         <div class="prow"><label>Czas [s] <button class="lockb" data-lock="time" title="Zablokuj: ta wartość się nie zmieni, gdy ustawiasz inne">🔓</button></label><input id="dur" type="number" min="0.5" max="3600" step="0.1" value="10"><input id="durSl" type="range" min="1" max="120" step="0.5" value="10"></div>
-        <div class="prow"><label>Prędkość</label><button class="lockb" data-lock="spd" title="Zablokuj: ta wartość się nie zmieni, gdy ustawiasz inne" style="margin-left:4px">🔓</button> <button id="btnZolw2" class="modetog">ZOLW</button> <button id="btnTurbo2" class="modetog">TURBO</button><input id="spdn" type="number" min="1" max="22" step="0.1" value="10"><input id="spd2" type="range" min="1" max="22" step="0.1" value="10"></div>
+        <div class="prow"><label>Prędkość <button class="lockb" data-lock="spd" title="Zablokuj: ta wartość się nie zmieni, gdy ustawiasz inne">🔓</button></label><input id="spdn" type="number" min="1" max="22" step="0.1" value="10"><input id="spd2" type="range" min="1" max="22" step="0.1" value="10"></div>
+        <div style="display:flex;gap:6px;margin:2px 0 0"><button id="btnZolw2" class="modetog">ZOLW</button><button id="btnTurbo2" class="modetog">TURBO</button></div>
         <div class="prow"><label>Rampa [%]</label><input id="rampn" type="number" min="0" max="100" step="0.5" value="50"><input id="ramp2" type="range" min="0" max="100" step="0.5" value="50"></div>
         <div class="small" id="spanInfo"></div>
         <details class="small"><summary>Więcej</summary>
@@ -631,7 +632,7 @@ const ICONS={
 };
 const ico=n=>'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">'+(ICONS[n]||'')+'</svg>';
 function injectIcons(root){ (root||document).querySelectorAll('[data-ico]').forEach(b=>{ if(!b.querySelector(':scope > svg.ic')) b.insertAdjacentHTML('afterbegin',ico(b.dataset.ico)); }); }
-const PAGE_VERSION='11.12, b59 (Pult)';
+const PAGE_VERSION='11.12, b61 (Pult)';
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 
 /* ========================= STAN ========================= */
